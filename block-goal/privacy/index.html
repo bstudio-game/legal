@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Goal – Privacy Policy</title>
+<!-- Không tải phông từ Google Fonts (tránh gửi IP người đọc sang bên thứ ba, GDPR): dùng Be Vietnam Pro nếu máy có, không thì phông hệ thống -->
+<style>
+/* VOICE: formal, calm, plain-spoken legal page for a casual football puzzle game.
+   IDEA: a match-day programme: a pitch-coloured cover band, then a clean printed page.
+   PICTURE: a small goal with stacked blocks and a ball, drawn in SVG on the pitch band.
+   COLOUR and TYPE: pitch green #157a3f, chalk white, orange accent #ff9f1c (the game's tab colour); Be Vietnam Pro.
+   LAYOUT: cover band with title + language switch, one 70ch column of sections, contact card at the end. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#14201a,#e8efe9);--mute:light-dark(#4f5e55,#a5b4aa);
+  --line:light-dark(#dde5df,#25342b);--pitch:light-dark(#157a3f,#0f4d29);--pitch2:light-dark(#1a8c49,#135a31);
+  --acc:#ff9f1c;--card:light-dark(#f3f8f4,#16231b);--link:light-dark(#0d6a35,#7fd6a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--link);overflow-wrap:anywhere}
+.cover{background:repeating-linear-gradient(90deg,var(--pitch) 0 64px,var(--pitch2) 64px 128px);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(24px,4vw,44px)}
+.cover-in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;align-items:center}
+.app{font-weight:600;font-size:15px;opacity:.9;margin:0 0 6px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 14px;font-weight:800;text-wrap:balance}
+.meta{margin:0 0 20px;font-size:15px;opacity:.92}
+.lang{display:inline-flex;background:rgba(0,0,0,.22);border-radius:999px;padding:4px;gap:4px}
+.lang button{font:600 15px/1 inherit;font-family:inherit;color:#fff;background:none;border:0;border-radius:999px;min-height:40px;padding:0 18px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#0f4d29}
+.lang button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.goal{width:100%;height:auto;display:block}
+main{max-width:720px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+.toc{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 28px;padding:0 0 18px;border-bottom:1px solid var(--line);font-size:14.5px}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+h2{font-size:22px;line-height:1.25;margin:36px 0 10px;font-weight:800;scroll-margin-top:16px}
+h2 .n{color:var(--acc);margin-right:8px}
+ul{padding-left:1.2em;margin:8px 0 12px}
+li{margin:4px 0}
+p{margin:8px 0 12px}
+.summary{background:var(--card);border-radius:14px;padding:18px 22px 10px;border-left:0}
+.summary ul{list-style:none;padding:0}
+.summary li{padding-left:28px;position:relative;margin:10px 0}
+.summary li::before{content:"";position:absolute;left:2px;top:.45em;width:14px;height:14px;border-radius:50%;background:var(--acc)}
+.contact{background:var(--card);border-radius:14px;padding:18px 22px;display:grid;gap:4px}
+.contact b{font-size:18px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.mail code{font:600 16px/1.4 inherit;font-family:inherit}
+.copy{font:600 14px/1 inherit;font-family:inherit;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{max-width:720px;margin:0 auto;padding:0 max(5vw,16px) 40px;color:var(--mute);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:600px){.cover-in{grid-template-columns:1fr}.goal{max-width:200px;order:-1}}
+@media(prefers-reduced-motion:no-preference){.ball{animation:kick 2.6s ease-in-out infinite}
+@keyframes kick{0%,100%{transform:translate(0,0)}50%{transform:translate(-8px,-6px)}}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="cover-in">
+    <div>
+      <p class="app" data-vi="Block Goal: Xếp Khối Sút Bóng" data-en="Block Goal: Puzzle Soccer">Block Goal: Xếp Khối Sút Bóng</p>
+      <h1 data-vi="Chính sách quyền riêng tư" data-en="Privacy Policy">Chính sách quyền riêng tư</h1>
+      <p class="meta" data-vi="Cập nhật lần cuối: 06/12/2026 · BStudio26" data-en="Last updated: 6 December 2026 · BStudio26">Cập nhật lần cuối: 06/12/2026 · BStudio26</p>
+      <div class="lang" role="group" aria-label="Ngôn ngữ / Language">
+        <button type="button" id="b-vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" id="b-en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <svg class="goal" viewBox="0 0 220 160" role="img" aria-label="Block Goal">
+      <ellipse cx="110" cy="146" rx="100" ry="10" fill="rgba(0,0,0,.18)"/>
+      <path d="M22 140V28h176v112" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+      <g stroke="rgba(255,255,255,.35)" stroke-width="1.5">
+        <path d="M44 32v106M66 32v106M88 32v106M110 32v106M132 32v106M154 32v106M176 32v106"/>
+        <path d="M26 52h168M26 74h168M26 96h168M26 118h168"/>
+      </g>
+      <g stroke="rgba(0,0,0,.25)" stroke-width="1.5">
+        <rect x="40" y="108" width="28" height="28" rx="5" fill="#ff9f1c"/>
+        <rect x="68" y="108" width="28" height="28" rx="5" fill="#3561cc"/>
+        <rect x="68" y="80" width="28" height="28" rx="5" fill="#ffd23f"/>
+        <rect x="124" y="108" width="28" height="28" rx="5" fill="#e4572e"/>
+      </g>
+      <g class="ball">
+        <circle cx="172" cy="118" r="16" fill="#fff" stroke="#14201a" stroke-width="2"/>
+        <path d="M172 109l7 5-3 8h-8l-3-8z" fill="#14201a"/>
+        <path d="M172 109v-7M179 114l7-3M176 122l4 7M168 122l-4 7M165 114l-7-3" stroke="#14201a" stroke-width="2"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+<!-- ===================== TIẾNG VIỆT ===================== -->
+<article id="vi" lang="vi">
+  <nav class="toc" aria-label="Mục lục">
+    <a href="#vi-1">Tóm tắt</a><a href="#vi-2">Dữ liệu trên máy</a><a href="#vi-3">Quảng cáo</a><a href="#vi-4">Chúng tôi không làm</a><a href="#vi-5">Trẻ em</a><a href="#vi-6">Quyền của bạn</a><a href="#vi-7">Thay đổi</a><a href="#vi-8">Liên hệ</a>
+  </nav>
+  <p>Block Goal: Xếp Khối Sút Bóng ("trò chơi") do <b>BStudio26</b> ("chúng tôi") phát hành trên Google Play. Chính sách này cho biết trò chơi xử lý dữ liệu của bạn như thế nào.</p>
+
+  <h2 id="vi-1"><span class="n">1</span>Tóm tắt</h2>
+  <div class="summary"><ul>
+    <li>Không cần đăng nhập, không có tài khoản. Chúng tôi không có máy chủ lưu dữ liệu người chơi.</li>
+    <li>Tiến độ chơi chỉ lưu trên điện thoại của bạn, không gửi cho chúng tôi hay bất kỳ ai. Trò chơi không hỏi tuổi hay năm sinh.</li>
+    <li>Trò chơi hiển thị quảng cáo của Google AdMob. Google có thể thu thập một số dữ liệu thiết bị để hiển thị quảng cáo, như mô tả ở mục 3.</li>
+  </ul></div>
+
+  <h2 id="vi-2"><span class="n">2</span>Dữ liệu lưu trên điện thoại của bạn</h2>
+  <ul>
+    <li>Tiến độ Đá Cúp, cúp đã giành, kỷ lục và danh hiệu Đá thường, số trận đã chơi: để lưu tiến độ.</li>
+    <li>Áo, bóng, sân đã mở khoá, đồ đang dùng, số áo: để ghi nhớ đồ của bạn.</li>
+    <li>Cài đặt âm thanh, rung, hiệu ứng: để ghi nhớ lựa chọn của bạn.</li>
+  </ul>
+  <p>Các dữ liệu này nằm trong bộ nhớ riêng của ứng dụng, không được gửi qua mạng và không được sao lưu lên đám mây. Gỡ trò chơi, hoặc xoá dữ liệu ứng dụng (Cài đặt › Ứng dụng › Block Goal › Bộ nhớ › Xoá dữ liệu), sẽ xoá toàn bộ.</p>
+
+  <h2 id="vi-3"><span class="n">3</span>Quảng cáo (Google AdMob)</h2>
+  <p>Trò chơi dùng Google Mobile Ads SDK để hiển thị quảng cáo có thưởng (bạn tự chọn xem để nhận thưởng) và quảng cáo xen giữa các trận. Khi hiển thị quảng cáo, Google có thể thu thập:</p>
+  <ul>
+    <li>Mã định danh quảng cáo (Advertising ID) và mã định danh ứng dụng (App set ID);</li>
+    <li>Địa chỉ IP và vị trí gần đúng suy ra từ IP;</li>
+    <li>Tương tác trong ứng dụng (lượt mở, chạm, xem quảng cáo), nhật ký sự cố và thông tin chẩn đoán.</li>
+  </ul>
+  <p>Google dùng dữ liệu này để hiển thị và đo lường quảng cáo, phân tích và chống gian lận. Dữ liệu được mã hoá khi truyền đi. Trò chơi yêu cầu quảng cáo không cá nhân hoá cho mọi người chơi, và giới hạn nội dung quảng cáo ở mức phù hợp thiếu niên.</p>
+  <p>Cách Google sử dụng dữ liệu: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+  <p>Bạn có thể đặt lại hoặc xoá ID quảng cáo trong Cài đặt Android › Google › Quảng cáo (hoặc Cài đặt › Bảo mật và quyền riêng tư › Quảng cáo).</p>
+
+  <h2 id="vi-4"><span class="n">4</span>Chúng tôi không làm</h2>
+  <p>Không thu thập tên, email, số điện thoại, danh bạ, ảnh, vị trí chính xác. Không bán dữ liệu.</p>
+
+  <h2 id="vi-5"><span class="n">5</span>Trẻ em</h2>
+  <p>Trò chơi dành cho người từ 13 tuổi trở lên, không hướng tới trẻ em dưới 13 tuổi.</p>
+
+  <h2 id="vi-6"><span class="n">6</span>Quyền của bạn</h2>
+  <p>Chúng tôi không lưu dữ liệu của bạn trên máy chủ, nên bạn kiểm soát dữ liệu trên máy bằng cách xoá dữ liệu hoặc gỡ trò chơi. Với dữ liệu quảng cáo, bạn dùng các tuỳ chọn của Google ở mục 3. Nếu có câu hỏi, liên hệ theo mục 8.</p>
+
+  <h2 id="vi-7"><span class="n">7</span>Thay đổi chính sách</h2>
+  <p>Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày "Cập nhật lần cuối".</p>
+
+  <h2 id="vi-8"><span class="n">8</span>Liên hệ</h2>
+  <div class="contact">
+    <b>BStudio26</b>
+    <div class="mail">Email: <a href="mailto:bscorelive@gmail.com"><code>bscorelive@gmail.com</code></a>
+      <button type="button" class="copy" data-copy="bscorelive@gmail.com" data-ok="Đã chép">Chép email</button></div>
+  </div>
+</article>
+
+<!-- ===================== ENGLISH ===================== -->
+<article id="en" lang="en" hidden>
+  <nav class="toc" aria-label="Contents">
+    <a href="#en-1">Summary</a><a href="#en-2">Data on your phone</a><a href="#en-3">Advertising</a><a href="#en-4">What we do not do</a><a href="#en-5">Children</a><a href="#en-6">Your rights</a><a href="#en-7">Changes</a><a href="#en-8">Contact</a>
+  </nav>
+  <p>Block Goal ("the game") is published on Google Play by <b>BStudio26</b> ("we"). This policy explains how the game handles your data.</p>
+
+  <h2 id="en-1"><span class="n">1</span>Summary</h2>
+  <div class="summary"><ul>
+    <li>No sign-in and no accounts. We do not run servers that store player data.</li>
+    <li>Your progress is stored only on your phone and is not sent to us or anyone else. The game does not ask for your age or date of birth.</li>
+    <li>The game shows ads from Google AdMob. Google may collect some device data to show ads, as described in section 3.</li>
+  </ul></div>
+
+  <h2 id="en-2"><span class="n">2</span>Data stored on your phone</h2>
+  <ul>
+    <li>Cup progress, cups won, records and titles, matches played: to save your progress.</li>
+    <li>Unlocked kits, balls and stadiums, items in use, shirt number: to remember your items.</li>
+    <li>Sound, vibration and effects settings: to remember your choices.</li>
+  </ul>
+  <p>This data stays in the app's private storage, is not sent over the network and is not backed up to the cloud. Uninstalling the game, or clearing its data (Settings › Apps › Block Goal › Storage › Clear data), deletes it all.</p>
+
+  <h2 id="en-3"><span class="n">3</span>Advertising (Google AdMob)</h2>
+  <p>The game uses the Google Mobile Ads SDK to show rewarded ads (which you choose to watch for a reward) and interstitial ads between matches. When showing ads, Google may collect:</p>
+  <ul>
+    <li>The advertising ID and app set ID;</li>
+    <li>IP address and approximate location derived from it;</li>
+    <li>In-app interactions (app launches, taps, ad views), crash logs and diagnostics.</li>
+  </ul>
+  <p>Google uses this data to serve and measure ads, for analytics and to prevent fraud. Data is encrypted in transit. The game requests non-personalised ads for all players and limits ad content to a teen-appropriate rating.</p>
+  <p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+  <p>You can reset or delete your advertising ID in Android Settings › Google › Ads (or Settings › Security &amp; privacy › Ads).</p>
+
+  <h2 id="en-4"><span class="n">4</span>What we do not do</h2>
+  <p>We do not collect names, email addresses, phone numbers, contacts, photos or precise location. We do not sell data.</p>
+
+  <h2 id="en-5"><span class="n">5</span>Children</h2>
+  <p>The game is intended for players aged 13 and over and is not directed at children under 13.</p>
+
+  <h2 id="en-6"><span class="n">6</span>Your rights</h2>
+  <p>We do not store your data on servers, so you control the data on your device by clearing the game's data or uninstalling it. For advertising data, use Google's options in section 3. For questions, contact us as in section 8.</p>
+
+  <h2 id="en-7"><span class="n">7</span>Changes</h2>
+  <p>When this policy changes, we will update this page and the "Last updated" date.</p>
+
+  <h2 id="en-8"><span class="n">8</span>Contact</h2>
+  <div class="contact">
+    <b>BStudio26</b>
+    <div class="mail">Email: <a href="mailto:bscorelive@gmail.com"><code>bscorelive@gmail.com</code></a>
+      <button type="button" class="copy" data-copy="bscorelive@gmail.com" data-ok="Copied">Copy email</button></div>
+  </div>
+</article>
+</main>
+<footer data-vi="© 2026 BStudio26 · Block Goal: Xếp Khối Sút Bóng" data-en="© 2026 BStudio26 · Block Goal: Puzzle Soccer">© 2026 BStudio26 · Block Goal: Xếp Khối Sút Bóng</footer>
+
+<script>
+{
+  const vi = document.getElementById('vi'), en = document.getElementById('en');
+  const bvi = document.getElementById('b-vi'), ben = document.getElementById('b-en');
+  function setLang(l) {
+    const isEn = l === 'en';
+    vi.hidden = isEn; en.hidden = !isEn;
+    bvi.setAttribute('aria-pressed', String(!isEn)); ben.setAttribute('aria-pressed', String(isEn));
+    document.documentElement.lang = isEn ? 'en' : 'vi';
+    document.title = isEn ? 'Block Goal – Privacy Policy' : 'Block Goal – Chính sách quyền riêng tư';
+    for (const el of document.querySelectorAll('[data-vi]')) el.textContent = el.dataset[isEn ? 'en' : 'vi'];
+  }
+  function fromHash() {
+    const h = location.hash.slice(1);
+    if (h.startsWith('en')) setLang('en');
+    else if (h.startsWith('vi')) setLang('vi');
+    else setLang((navigator.language || '').toLowerCase().startsWith('vi') ? 'vi' : 'en');
+  }
+  bvi.addEventListener('click', () => { setLang('vi'); location.hash = 'vi'; });
+  ben.addEventListener('click', () => { setLang('en'); location.hash = 'en'; });
+  window.addEventListener('hashchange', fromHash);
+  for (const b of document.querySelectorAll('.copy')) {
+    b.addEventListener('click', async () => {
+      const label = b.textContent;
+      try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = b.dataset.ok; }
+      catch (e) { b.textContent = b.dataset.copy; }
+      setTimeout(() => { b.textContent = label; }, 1800);
+    });
+  }
+  fromHash();
+}
+</script>
+</body>
+</html>
